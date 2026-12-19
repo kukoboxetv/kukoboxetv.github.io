@@ -22,7 +22,14 @@
 <a class="marca" href="index.html"><img src="../assets/img/cubo.png" alt="" width="34" height="34"><span>KukoBoxE-TV</span></a>
 <nav><a href="index.html" class=cur>Início</a><a href="caracteristicas.html">Funcionalidades</a><a href="ayuda/index.html">Ajuda</a><a href="novedades.html">Novidades</a><a href="preguntas.html">Perguntas</a><a class="descarga-mini" href="descargar.html">Descarregar</a></nav>
 <div class="idiomas"><a href="../es/index.html" hreflang="es">ES</a><a href="../en/index.html" hreflang="en">EN</a><a href="../pt/index.html" class=activo hreflang="pt">PT</a><a href="../fr/index.html" hreflang="fr">FR</a></div>
-</div></header>
+</div><div id="contadores" class="contadores" data-c="https://kukoboxetv.goatcounter.com/counter/" data-l="pt" data-m="O teu navegador ({nav}) não permite mostrar os contadores de visitas, descargas e aberturas do programa." hidden><div class="ancho"><span title="Visitas"><i aria-hidden="true">👁</i><b data-p="TOTAL">–</b> Visitas</span><span title="Descargas"><i aria-hidden="true">⬇</i><b data-p="/descarga-appimage">–</b> Descargas</span><span title="Aberturas do programa"><i aria-hidden="true">▶</i><b data-p="/app/arranque">–</b> Aberturas do programa</span></div></div><script>(function(){var c=document.getElementById("contadores");if(!c)return;
+function nav(){var u=navigator.userAgent,p=Promise.resolve();
+if(navigator.brave&&navigator.brave.isBrave)return navigator.brave.isBrave().then(function(b){return b?"Brave":otro(u)}).catch(function(){return otro(u)});return Promise.resolve(otro(u));}
+function otro(u){return/Edg\//.test(u)?"Edge":/OPR\/|Opera/.test(u)?"Opera":/Vivaldi/.test(u)?"Vivaldi":/Firefox/.test(u)?"Firefox":/Chrome|Chromium/.test(u)?"Chrome":/Safari/.test(u)?"Safari":"";}
+var bien=0,mal=0,hechos=0,tot=c.querySelectorAll("b").length;
+function fin(){if(++hechos<tot)return;if(bien){c.hidden=false;return;}if(mal){nav().then(function(n){c.querySelector(".ancho").innerHTML="<span>"+c.dataset.m.replace("{nav}",n||"?")+"</span>";c.hidden=false;});}}
+c.querySelectorAll("b").forEach(function(b){var p=b.dataset.p;fetch(c.dataset.c+(p==="TOTAL"?"TOTAL":"/"+p.replace(/^\//,""))+".json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){
+var v=parseInt(String(j.count).replace(/\D/g,""),10)||0;b.textContent=v.toLocaleString(c.dataset.l);bien++;fin();}).catch(function(){mal++;fin();});});})();</script></header>
 <main id="contenido">
 
 <section class="heroe"><div class="ancho">
@@ -42,8 +49,7 @@
 <section class="ancho"><div class="cta"><h2>Descarrega-o</h2><p class="suave">Um único ficheiro, sem instalar mais nada.</p>
 <p class="botones"><a class="boton-grande" href="descargar.html">Descarregar para Linux</a><a class="boton-suave" href="ayuda/index.html">Ler a ajuda</a></p></div></section>
 </main>
-<footer><div class="ancho"><div id="contadores" class="contadores" data-c="https://kukoboxetv.goatcounter.com/counter/" hidden><div><b data-p="TOTAL">–</b><span>Visitas ao site</span></div><div><b data-p="descarga-appimage">–</b><span>Descargas do programa</span></div><div><b data-p="app/arranque">–</b><span>Vezes que o KukoBoxE-TV foi aberto</span></div></div><p class="suave pequeno">Contador de visitas sem cookies nem dados pessoais.</p><script>(function(){var c=document.getElementById("contadores");if(!c)return;var n=0;
-c.querySelectorAll("b").forEach(function(b){fetch(c.dataset.c+(b.dataset.p==="TOTAL"?"TOTAL":"/"+b.dataset.p.replace(/^\//,""))+".json").then(function(r){return r.json()}).then(function(j){if(j&&j.count!==undefined){b.textContent=j.count;n++;c.hidden=false;}}).catch(function(){});});})();</script><p class="enlaces-pie"><a href="caracteristicas.html">Funcionalidades</a><a href="ayuda/index.html">Ajuda</a><a href="novedades.html">Novidades</a><a href="preguntas.html">Perguntas</a><a href="descargar.html">Descarregar</a><a href="https://github.com/kukoboxetv/KukoBox-descargas">GitHub</a></p><p>KukoBoxE-TV · Versão 0.107 (18/12/2026)</p><p class="suave">Feito com carinho para quem ama os jogos de sempre.</p></div></footer>
+<footer><div class="ancho"><p class="enlaces-pie"><a href="caracteristicas.html">Funcionalidades</a><a href="ayuda/index.html">Ajuda</a><a href="novedades.html">Novidades</a><a href="preguntas.html">Perguntas</a><a href="descargar.html">Descarregar</a><a href="https://github.com/kukoboxetv/KukoBox-descargas">GitHub</a></p><p>KukoBoxE-TV · Versão 0.107 (18/12/2026)</p><p class="suave">Feito com carinho para quem ama os jogos de sempre.</p><p class="suave pequeno">Contador de visitas sem cookies nem dados pessoais.</p></div></footer>
 <div id="lupa" hidden><img alt=""></div>
 <script>
 (function(){var l=document.getElementById("lupa"),i=l.querySelector("img");
