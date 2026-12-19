@@ -62,8 +62,19 @@ nav a.cur{opacity:1;border-bottom:2px solid var(--a1)}
 .req{width:100%;border-collapse:collapse;margin:10px 0}.req th,.req td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--borde)}.req th{width:150px;color:var(--a2);white-space:nowrap}
 .faq details{background:var(--card);border:1px solid var(--borde);border-radius:12px;margin:10px 0;padding:2px 18px}.faq summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none}.faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";float:right;color:var(--a2);font-size:22px;line-height:1}.faq details[open] summary::after{content:"−"}.faq p{margin:0 0 14px;color:#d3dcec}
-.contadores{background:#0a1224;border-top:1px solid var(--borde);font-size:13px;color:var(--suave)}.contadores[hidden]{display:none}
-.contadores .ancho{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;padding-top:5px;padding-bottom:5px}.contadores span{white-space:nowrap}.contadores i{font-style:normal;margin-right:5px}.contadores b{color:var(--a2);font-size:15px}
+.contadores{background:linear-gradient(90deg,#0b1430,#150f33 50%,#0b1430);border-top:1px solid #26365a;border-bottom:1px solid #1b2744}.contadores[hidden]{display:none}
+.contadores .ancho{display:flex;gap:8px 34px;justify-content:center;align-items:center;flex-wrap:wrap;padding-top:9px;padding-bottom:9px}
+.vivo{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:1.4px;color:#53e39a;text-transform:uppercase}
+.vivo i{width:8px;height:8px;border-radius:50%;background:#2fe38a;box-shadow:0 0 0 0 rgba(47,227,138,.7);animation:latido 1.8s infinite}
+@keyframes latido{70%{box-shadow:0 0 0 9px rgba(47,227,138,0)}100%{box-shadow:0 0 0 0 rgba(47,227,138,0)}}
+.cnt{display:flex;align-items:center;gap:11px}
+.cnt .ico{display:grid;place-items:center;width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--a1),#2f7bff);box-shadow:0 4px 16px rgba(99,102,241,.4);color:#fff;flex:none}
+.cnt svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cnt:nth-of-type(3) svg{fill:currentColor;stroke-width:1}
+.cnt b{display:block;font-size:22px;line-height:1.05;font-weight:800;letter-spacing:-.3px;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#fff,#a8c4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cnt small{display:block;font-size:10.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--suave);margin-top:2px;white-space:nowrap}
+.contadores .aviso{gap:12px;color:#d3dcec;font-size:13.5px}.contadores .aviso svg{width:22px;height:22px;fill:none;stroke:#f5a524;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media(max-width:620px){.contadores .ancho{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:7px 12px}.vivo{display:none}.cnt{flex-direction:column;gap:3px;text-align:center}.cnt .ico{width:28px;height:28px;border-radius:9px}.cnt svg{width:15px;height:15px}.cnt b{font-size:18px}.cnt small{font-size:9.5px;letter-spacing:.5px;white-space:normal}.contadores .aviso{display:flex;text-align:left}}
 .pequeno{font-size:13px}
 .enlaces-pie{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
 #lupa{position:fixed;inset:0;background:rgba(3,6,12,.92);display:grid;place-items:center;z-index:100;cursor:zoom-out;padding:20px}#lupa[hidden]{display:none}#lupa img{max-width:96vw;max-height:94vh;border-radius:10px}
