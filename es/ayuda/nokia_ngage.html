@@ -3,20 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e1b">
 <title>Nokia N-Gage: cómo preparar los juegos · KukoBoxE-TV</title>
 <meta name="description" content="Los juegos de N-Gage suelen venir en una carpeta con varios archivos «.app» y otros datos. Para que KukoBoxE-TV sepa que todo eso es un solo juego , la carpeta ">
+<link rel="canonical" href="https://kukoboxetv.github.io/es/ayuda/nokia_ngage.html">
+<link rel="alternate" hreflang="es" href="https://kukoboxetv.github.io/es/ayuda/nokia_ngage.html"><link rel="alternate" hreflang="en" href="https://kukoboxetv.github.io/en/ayuda/nokia_ngage.html"><link rel="alternate" hreflang="pt" href="https://kukoboxetv.github.io/pt/ayuda/nokia_ngage.html"><link rel="alternate" hreflang="fr" href="https://kukoboxetv.github.io/fr/ayuda/nokia_ngage.html"><link rel="alternate" hreflang="x-default" href="https://kukoboxetv.github.io/es/ayuda/nokia_ngage.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="KukoBoxE-TV">
+<meta property="og:title" content="Nokia N-Gage: cómo preparar los juegos · KukoBoxE-TV"><meta property="og:description" content="Los juegos de N-Gage suelen venir en una carpeta con varios archivos «.app» y otros datos. Para que KukoBoxE-TV sepa que todo eso es un solo juego , la carpeta ">
+<meta property="og:url" content="https://kukoboxetv.github.io/es/ayuda/nokia_ngage.html"><meta property="og:image" content="https://kukoboxetv.github.io/assets/img/logotipo.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../../assets/img/cubo.png">
 <link rel="stylesheet" href="../../assets/estilo.css">
 </head>
 <body>
+<a class="salto" href="#contenido">Saltar al contenido</a>
 <header class="barra"><div class="ancho">
 <a class="marca" href="../index.html"><img src="../../assets/img/cubo.png" alt="" width="34" height="34"><span>KukoBoxE-TV</span></a>
-<nav><a href="../index.html">Inicio</a><a href="index.html">Ayuda</a><a href="../novedades.html">Novedades</a>
-<a class="descarga-mini" href="https://github.com/kukoboxetv/KukoBox-descargas/releases/tag/ultima">Descargar</a></nav>
+<nav><a href="../index.html">Inicio</a><a href="../caracteristicas.html">Características</a><a href="index.html" class=cur>Ayuda</a><a href="../novedades.html">Novedades</a><a href="../preguntas.html">Preguntas</a><a class="descarga-mini" href="../descargar.html">Descargar</a></nav>
 <div class="idiomas"><a href="../../es/ayuda/nokia_ngage.html" class=activo hreflang="es">ES</a><a href="../../en/ayuda/nokia_ngage.html" hreflang="en">EN</a><a href="../../pt/ayuda/nokia_ngage.html" hreflang="pt">PT</a><a href="../../fr/ayuda/nokia_ngage.html" hreflang="fr">FR</a></div>
 </div></header>
-<main>
+<main id="contenido">
 <article class="ancho tema-pagina" style="--c:#ef5b7b"><p class="migas"><a href="index.html">← Todos los temas</a> · <span style="color:#ef5b7b">Sistemas, paso a paso</span></p><h1>Nokia N-Gage: cómo preparar los juegos</h1><p>Los juegos de N-Gage suelen venir en una carpeta con varios archivos «.app» y otros datos. Para que KukoBoxE-TV sepa que todo eso es <b>un solo juego</b>, la carpeta debe acabar en <b>.ngage</b>.</p><h2>Cómo prepararlo</h2><ol class="pasos"><li>Pon todos los archivos del juego dentro de una misma carpeta.</li><li>Ponle como nombre el del juego y acabado en «.ngage». Por ejemplo, «Pandemonium.ngage».</li><li>Entra en <span class="boton">Sistemas</span>, abre el sistema Nokia N-Gage y pulsa <span class="boton">Añadir</span>. Elige la carpeta.</li></ol><p>KukoBoxE-TV no mira dentro de la carpeta buscando archivos «.app»: toma la carpeta entera como un único juego y usa su nombre, sin el «.ngage», como título.</p><div class="caja" style="--c:#ef5b7b"><b>Importante</b><p>Una carpeta sin la terminación «.ngage» no se toma como un juego. Si dentro tiene varios «.app», KukoBoxE-TV los verá como juegos distintos.</p></div><div class="caja" style="--c:#4aa3ff"><b>Nota</b><p>La carpeta del sistema se llama «ngage». Si tenías una antigua llamada «nokia-NGage», KukoBoxE-TV la cambia sola, con todo lo que tenía dentro.</p></div><h2>El firmware de la consola</h2><p>Para abrir los juegos de N-Gage hace falta el <b>firmware</b> de la consola: el archivo <b>SYM.ROM</b>, que es el sistema interno del móvil. Sin él, el juego se queda con la pantalla en negro y no responde.</p><ol class="pasos"><li>Crea la carpeta «eka2l1/firmware» dentro de «datos/bios».</li><li>Copia ahí el archivo SYM.ROM de tu consola.</li><li>Entra en Herramientas &gt; Gestionar &gt; Sistemas, abre la pestaña BIOS y comprueba que el firmware aparece como «Encontrada».</li></ol><div class="caja" style="--c:#f5a524"><b>Aviso</b><p>KukoBoxE-TV nunca descarga una BIOS, un firmware ni un juego. Eso lo tienes que hacer tú por tu cuenta.</p></div><h2>Lomo y caja 3D que monta KukoBoxE-TV</h2><p>Si un juego de N-Gage tiene carátula pero no tiene lomo ni caja 3D, KukoBoxE-TV los monta por ti. El lomo usa la plantilla del sistema, con su logotipo y sus colores ya dibujados arriba. Debajo va el logotipo del juego (si no lo tiene, su título en vertical) y abajo el logotipo de KukoBoxE-TV. Con ese lomo y la carátula se hace la caja 3D.</p><p>La caja 3D no se guarda en el disco: KukoBoxE-TV la dibuja en el momento en que la necesitas, con la carátula y el lomo del juego, y se queda en una caché pequeña que puedes borrar sin perder nada. Así ocupa mucho menos espacio. Si el juego tiene una caja 3D real, se usa esa. En «Ver» puedes elegir «Carátula 3D» o «Lomo de la caja» para ver estos dibujos en las tarjetas.</p><p>Si más adelante consigues el lomo o la caja 3D de verdad, KukoBoxE-TV usa esos en lugar de los que montó él.</p><div class="navtema"><a href="juegos_windows.html">← Anterior<span>Juegos de Windows: cómo prepararlos</span></a><a class="der" href="epic.html">Siguiente →<span>Juegos de Epic Games</span></a></div></article></main>
-<footer><div class="ancho"><p>KukoBoxE-TV · Versión 0.107 (18/12/2026)</p><p class="suave">Hecho con cariño para quien ama los juegos de siempre.</p></div></footer>
+<footer><div class="ancho"><p class="enlaces-pie"><a href="../caracteristicas.html">Características</a><a href="index.html">Ayuda</a><a href="../novedades.html">Novedades</a><a href="../preguntas.html">Preguntas</a><a href="../descargar.html">Descargar</a><a href="https://github.com/kukoboxetv/KukoBox-descargas">GitHub</a></p><p>KukoBoxE-TV · Versión 0.107 (18/12/2026)</p><p class="suave">Hecho con cariño para quien ama los juegos de siempre.</p></div></footer>
+<div id="lupa" hidden><img alt=""></div>
+<script>
+(function(){var l=document.getElementById("lupa"),i=l.querySelector("img");
+document.querySelectorAll("figure img").forEach(function(m){m.style.cursor="zoom-in";m.addEventListener("click",function(){i.src=m.src;i.alt=m.alt;l.hidden=false;});});
+l.addEventListener("click",function(){l.hidden=true;});document.addEventListener("keydown",function(e){if(e.key==="Escape")l.hidden=true;});})();
+</script>
 </body>
 </html>
