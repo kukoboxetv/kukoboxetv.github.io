@@ -5,10 +5,10 @@ a{color:var(--a2);text-decoration:none}a:hover{text-decoration:underline}
 .ancho{max-width:1040px;margin:0 auto;padding:0 22px}
 .suave{color:var(--suave)}
 .barra{position:sticky;top:0;z-index:10;background:rgba(8,14,27,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--borde)}
-.barra .ancho{display:flex;align-items:center;gap:22px;min-height:62px;flex-wrap:wrap}
+.barra .ancho{max-width:1240px;display:flex;align-items:center;gap:22px;min-height:62px;flex-wrap:wrap}
 .marca{display:flex;align-items:center;gap:10px;color:var(--texto);font-weight:800;font-size:19px}
 .marca:hover{text-decoration:none}
-nav{display:flex;gap:18px;align-items:center;flex:1;flex-wrap:wrap}nav a{color:var(--texto);opacity:.85}nav a:hover{opacity:1;text-decoration:none}
+nav{display:flex;gap:16px;font-size:16px;align-items:center;flex:1;flex-wrap:wrap}nav a{color:var(--texto);opacity:.85}nav a:hover{opacity:1;text-decoration:none}
 .descarga-mini{background:var(--a1);color:#fff!important;opacity:1!important;padding:6px 14px;border-radius:10px;font-weight:700}
 .idiomas{display:flex;gap:4px}.idiomas a{color:var(--suave);padding:3px 8px;border-radius:8px;font-size:13px;font-weight:700}
 .idiomas a.activo,.idiomas a:hover{background:var(--card);color:var(--texto);text-decoration:none}
@@ -26,6 +26,9 @@ h2{font-size:26px;margin:46px 0 16px}h3{margin:0 0 6px;font-size:18px}
 .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(440px,1fr));gap:22px}
 figure{margin:20px 0;text-align:center}figure img{max-width:100%;height:auto;border-radius:12px;border:1px solid var(--borde);box-shadow:0 10px 36px rgba(0,0,0,.45)}
 figcaption{color:var(--suave);font-size:14px;margin-top:8px}
+.indice{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.indice a{border:1px solid var(--borde);background:var(--panel);color:var(--texto);border-radius:10px;padding:5px 12px;font-size:14px}.indice a:hover{border-color:var(--a1);text-decoration:none}
+.parada{margin:64px 0 0;scroll-margin-top:150px}.parada-t{display:flex;gap:14px;align-items:center}.parada-t h2{margin:0}.parada-t span{flex:none;width:38px;height:38px;border-radius:12px;background:var(--a1);color:#fff;font-weight:800;display:grid;place-items:center}
+.parada p{margin:12px 0 6px;font-size:18px}.parada ul{margin:0;padding-left:22px;color:var(--suave)}
 .caja{margin:20px 0;padding:12px 18px;background:var(--card);border-left:5px solid var(--c,#4aa3ff);border-radius:8px}.caja b{color:var(--c)}.caja p{margin:4px 0 0}
 .descarga{margin-bottom:60px}
 .pasos{padding-left:0;list-style:none;counter-reset:n}.pasos li{counter-increment:n;position:relative;padding-left:42px;margin:12px 0;min-height:30px}
