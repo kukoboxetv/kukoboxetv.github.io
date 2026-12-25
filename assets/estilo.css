@@ -63,6 +63,7 @@ nav a.cur{opacity:1;border-bottom:2px solid var(--a1)}
 .izq{justify-content:flex-start}
 .estrecho{max-width:820px}
 .req{width:100%;border-collapse:collapse;margin:10px 0}.req th,.req td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--borde)}.req th{width:150px;color:var(--a2);white-space:nowrap}
+.codigo{background:var(--card);border:1px solid var(--borde);border-left:4px solid var(--a2);border-radius:10px;padding:12px 16px;overflow-x:auto;font-size:14px;line-height:1.5}
 .faq details{background:var(--card);border:1px solid var(--borde);border-radius:12px;margin:10px 0;padding:2px 18px}.faq summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none}.faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";float:right;color:var(--a2);font-size:22px;line-height:1}.faq details[open] summary::after{content:"−"}.faq p{margin:0 0 14px;color:#d3dcec}
 .contadores{background:linear-gradient(90deg,#0b1430,#150f33 50%,#0b1430);border-top:1px solid #26365a;border-bottom:1px solid #1b2744}.contadores[hidden]{display:none}
